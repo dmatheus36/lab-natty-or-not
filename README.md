@@ -20,7 +20,7 @@ Projeto desenvolvido para o desafio *Natty or Not* da DIO, materializado em um e
 * **Diretrizes Visuais e Prompt Base Documentados:** Estabelece a composição da cena nas dunas ao entardecer, a integração do HUD discreto na base da tela e o fluxo de pós-produção para manter a fidelidade estética do projeto.
 * **Base Pronta para Portfólio:** Organiza pesquisa histórica, direção de arte e design de sistemas em um formato coeso e apresentável no GitHub.
 
-* [link para o ebook]()
+* [link para o ebook](https://github.com/dmatheus36/lab-natty-or-not/blob/main/projeto/projeto.md)
 
 ## 💬 Reflexão
 Criar algo que pareça "natty" com IA generativa exige contenção e critério em vez de buscar o efeito mais chamativo logo na primeira tentativa. Ao cruzar **videogame**, **desertos** e **história**, fica claro que a credibilidade nasce do equilíbrio entre rigor histórico, legibilidade de interface e naturalidade visual — sabendo o que incluir, o que cortar e onde parar para construir um projeto com identidade própria.
